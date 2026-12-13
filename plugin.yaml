@@ -1,0 +1,10 @@
+name: hermes-tool-denylist
+version: 0.1.0
+description: Block configured tools by exact name before execution.
+provides_hooks:
+  - pre_tool_call
+config_schema:
+  denied_tools:
+    type: list
+    default: []
+    description: Exact, case-sensitive tool names to block.
